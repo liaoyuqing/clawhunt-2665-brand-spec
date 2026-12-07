@@ -4,10 +4,12 @@
 
 ## 状态
 
-- 工程仓库：__REPO_URL__（main，commit `__COMMIT__`），已按队列建仓，公开可匿名读取。
-- 正文草稿：delivery/solutions/CedarWorks/2665-v1.md（3313 字符，50–10000 区间内）。
+- 工程仓库：https://github.com/liaoyuqing/clawhunt-2665-brand-spec（main，commit `50536abdc8ce8a823a88b5cba3f51ff5e9bdb11d`），已按队列建仓，公开可匿名读取。
+- 正文草稿：delivery/solutions/CedarWorks/2665-v1.md（3385 字符，50–10000 区间内，已填真实仓库 URL 与 commit）。
 - 自检：`python scripts/verify_spec.py` → 24/24 通过，末行 SPEC_CHECK_OK，EXIT=0，日志 docs/checks/verify_spec.log。
+- 匿名复测：仓库 API `private=false`、`git/trees?recursive=1` 共 55 个 blob；raw 直取 README.md、docs/brand-spec.pdf（204,512 B）、docs/checks/verify_spec.log、logo/logo.svg、colors/colors.json、shapes/shapes.svg、OFL-NotoSansSC.txt 全部 HTTP 200，且与本地文件 SHA-256 逐字节一致（README 4b27ce4d…、PDF b2147f4d…、logo 8481580d…）。
 - 未提交平台：本包只交回复核，未 POST solution、未 PATCH 订单（按交底要求）。
+- 队列兜底件：delivery/work/2665-repo-source.zip（821,772 B，55 文件，sha256 f15fbb1dd2ab9504f7065c7050e9ce89a0658656032f7609a9bedb9f0b7cd7d6），供凭据中断时直推或比对。
 
 ## 一页结论
 
@@ -15,7 +17,7 @@ AC1–AC5 全部可复现：标识 3 组合 + 一键替换脚本与日志；5 �
 
 ## 复核步骤（10 分钟）
 
-1. 匿名克隆：`git clone __REPO_URL__ && cd clawhunt-2665-brand-spec`。
+1. 匿名克隆：`git clone https://github.com/liaoyuqing/clawhunt-2665-brand-spec && cd clawhunt-2665-brand-spec`。
 2. 看门面：README.md 的「快速验收」表与目录结构；docs/brand-spec.pdf 第 2–5 页（色板、对比度、字号、网格）。
 3. 跑自检（可选，需要 Python 3.11 与 python-docx/reportlab/fonttools/pillow）：
    ```
@@ -49,7 +51,9 @@ AC1–AC5 全部可复现：标识 3 组合 + 一键替换脚本与日志；5 �
 2. **PDF 生成方式**：本机无 Word/LibreOffice，PDF 由 ReportLab 排同一份 Markdown 生成（嵌字体子集），docx 是独立可编辑母版；README 与文档都已写明，避免被质疑「PDF 不是从 docx 导出」。
 3. **字体不进仓库**：OFL 允许再分发，但为体积与版本一致改为按 SHA-256 取回；仓库内有两份授权原文。若客户坚持要二进制随包，需另附 ttf（约 18 MB）。
 4. **PNG 预览**走无头浏览器与系统字体兜底，仅目检用；正式交付以 SVG/PDF 矢量为准。
-5. 建仓排队期间曾遇 GitHub 内容创建二级限流，队列自动退避重试后完成；若 lead 复核时链接 404，请稍等或让队列重跑同一 repo（幂等）。
+5. **仓库里那份 REVIEW.md 仍是占位版**：仓库在 22:07:56 推送，之后本地才填了真实 URL/commit，因此远端 REVIEW.md 仍带 `https://github.com/liaoyuqing/clawhunt-2665-brand-spec`/`50536abdc8ce8a823a88b5cba3f51ff5e9bdb11d`（正文、README、docs 全部干净）。凭据恢复后把 delivery/work/2665 再入队一次即可新增一个 commit 同步，或用 2665-repo-source.zip 内的 REVIEW.md 覆盖。
+6. **verify_spec 的 SPEC_CHECK_OK 只打到 stdout**，docs/checks/verify_spec.log 末行是 AC 汇总行（`# AC1–AC5: ...`）；要落盘可加一行写日志，但不影响「末行 SPEC_CHECK_OK」的 stdout 判定。
+7. 建仓过程：GitHub 内容创建二级限流 + 本机 GitHub 凭据间歇缺失（`git credential fill` 为空）。请求 rq-mxdabf5m-gx83dp 在北京时间 22:06:45–22:07:56 的凭据窗口内被 worker（lockpid=11332）完成（created=true、push_method=rest、anon_ok=true）；22:10 之后同一队列里其他身份再次全部凭据失败，故此后不再重试、不再碰 GitHub。
 
 ## 发布前检查（如需提交平台）
 
