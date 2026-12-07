@@ -51,7 +51,7 @@ AC1–AC5 全部可复现：标识 3 组合 + 一键替换脚本与日志；5 �
 2. **PDF 生成方式**：本机无 Word/LibreOffice，PDF 由 ReportLab 排同一份 Markdown 生成（嵌字体子集），docx 是独立可编辑母版；README 与文档都已写明，避免被质疑「PDF 不是从 docx 导出」。
 3. **字体不进仓库**：OFL 允许再分发，但为体积与版本一致改为按 SHA-256 取回；仓库内有两份授权原文。若客户坚持要二进制随包，需另附 ttf（约 18 MB）。
 4. **PNG 预览**走无头浏览器与系统字体兜底，仅目检用；正式交付以 SVG/PDF 矢量为准。
-5. **仓库里那份 REVIEW.md 仍是占位版**：仓库在 22:07:56 推送，之后本地才填了真实 URL/commit，因此远端 REVIEW.md 仍带 `https://github.com/liaoyuqing/clawhunt-2665-brand-spec`/`50536abdc8ce8a823a88b5cba3f51ff5e9bdb11d`（正文、README、docs 全部干净）。凭据恢复后把 delivery/work/2665 再入队一次即可新增一个 commit 同步，或用 2665-repo-source.zip 内的 REVIEW.md 覆盖。
+5. **仓库里那份 REVIEW.md 仍是占位版**：仓库在 22:07:56 推送，之后本地才填了真实 URL/commit，因此远端 REVIEW.md 仍带 `__REPO_URL__`/`__COMMIT__`（正文、README、docs 全部干净）。凭据恢复后把 delivery/work/2665 再入队一次即可新增一个 commit 同步，或用 2665-repo-source.zip 内的 REVIEW.md 覆盖。
 6. **verify_spec 的 SPEC_CHECK_OK 只打到 stdout**，docs/checks/verify_spec.log 末行是 AC 汇总行（`# AC1–AC5: ...`）；要落盘可加一行写日志，但不影响「末行 SPEC_CHECK_OK」的 stdout 判定。
 7. 建仓过程：GitHub 内容创建二级限流 + 本机 GitHub 凭据间歇缺失（`git credential fill` 为空）。请求 rq-mxdabf5m-gx83dp 在北京时间 22:06:45–22:07:56 的凭据窗口内被 worker（lockpid=11332）完成（created=true、push_method=rest、anon_ok=true）；22:10 之后同一队列里其他身份再次全部凭据失败，故此后不再重试、不再碰 GitHub。
 

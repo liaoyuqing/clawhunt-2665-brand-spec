@@ -1,4 +1,4 @@
-# verify_spec 2026-12-07T21:46:14
+# verify_spec 2026-12-07T22:33:08
 [PASS] AC1 母版存在 · logo/logo.svg
 [PASS] AC1 三种组合 · symbol: logo-horizontal, logo-vertical, logo-mono
 [PASS] AC1 页面以 use 引用而非复制本体 · 7 处 use
