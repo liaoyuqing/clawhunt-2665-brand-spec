@@ -1,0 +1,74 @@
+{
+ "meta": {
+ "name": "会员空间平台 · 字体授权与来源",
+ "version": "1.0",
+ "note": "两款字体均为 SIL Open Font License 1.1，可商用、可嵌入、可再分发；仓库不附带字体二进制，用 scripts/fetch_fonts.py 按 SHA-256 取回。",
+ "license_dir": "typography/fonts/licenses/",
+ "build_note": "构建期用 fontTools 从可变字体实例化 400/600/700 静态字重，供 PDF 嵌入与位图渲染；实例化不改字形，仅固定轴值。"
+ },
+ "fonts": [
+ {
+ "family": "Noto Sans SC",
+ "role": "中文黑体（标题 / 副标题 / 正文 / 注释）",
+ "script": "Hans",
+ "license": "SIL Open Font License 1.1",
+ "license_file": "typography/fonts/licenses/OFL-NotoSansSC.txt",
+ "license_url": "https://scripts.sil.org/OFL",
+ "copyright": "Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'",
+ "reserved_font_name": "Source",
+ "source_url": "https://github.com/google/fonts/tree/main/ofl/notosanssc",
+ "download_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosanssc/NotoSansSC%5Bwght%5D.ttf",
+ "file": "NotoSansSC[wght].ttf",
+ "sha256": "a3041811a78c361b1de50f953c805e0244951c21c5bd412f7232ef0d899af0da",
+ "size_bytes": 17772300,
+ "variable_axes": {
+ "wght": [
+ 100,
+ 900
+ ]
+ },
+ "used_weights": [
+ 400,
+ 500,
+ 700
+ ],
+ "commercial_use": true
+ },
+ {
+ "family": "Inter",
+ "role": "西文与数字无衬线（标题 / 副标题 / 正文 / 注释）",
+ "script": "Latn",
+ "license": "SIL Open Font License 1.1",
+ "license_file": "typography/fonts/licenses/OFL-Inter.txt",
+ "license_url": "https://scripts.sil.org/OFL",
+ "copyright": "Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)",
+ "reserved_font_name": null,
+ "source_url": "https://github.com/google/fonts/tree/main/ofl/inter",
+ "download_url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/Inter%5Bopsz,wght%5D.ttf",
+ "file": "Inter[opsz,wght].ttf",
+ "sha256": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+ "size_bytes": 876576,
+ "variable_axes": {
+ "opsz": [
+ 14,
+ 32
+ ],
+ "wght": [
+ 100,
+ 900
+ ]
+ },
+ "used_weights": [
+ 400,
+ 600,
+ 700
+ ],
+ "commercial_use": true
+ }
+ ],
+ "stacks": {
+ "base": "Inter, 'Noto Sans SC', 'Source Han Sans SC', system-ui, sans-serif",
+ "cjk_first": "'Noto Sans SC', 'Source Han Sans SC', Inter, sans-serif",
+ "mono": "'JetBrains Mono', 'SFMono-Regular', Consolas, monospace"
+ }
+}

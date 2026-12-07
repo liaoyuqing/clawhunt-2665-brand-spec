@@ -1,0 +1,69 @@
+/* 会员空间平台 · 字体与字号令牌（由 typography/tokens.json 派生，改令牌后同步本文件） */
+:root {
+ --font-family-sans: Inter, "Noto Sans SC", "Source Han Sans SC", system-ui, sans-serif;
+ --font-family-display: "Noto Sans SC", "Source Han Sans SC", Inter, sans-serif;
+
+ --font-weight-regular: 400;
+ --font-weight-medium: 500;
+ --font-weight-semibold: 600;
+ --font-weight-bold: 700;
+
+ --font-size-title: 48px;
+ --font-size-subtitle: 32px;
+ --font-size-body: 20px;
+ --font-size-caption: 14px;
+
+ --line-height-title: 60px;
+ --line-height-subtitle: 44px;
+ --line-height-body: 32px;
+ --line-height-caption: 20px;
+
+ --tracking-title: 0.02em;
+ --tracking-subtitle: 0.015em;
+ --tracking-body: 0;
+ --tracking-caption: 0.02em;
+
+ /* 印刷换算（1 px = 0.75 pt） */
+ --font-size-title-pt: 36pt;
+ --font-size-subtitle-pt: 24pt;
+ --font-size-body-pt: 15pt;
+ --font-size-caption-pt: 10.5pt;
+}
+
+.type-title {
+ font-family: var(--font-family-display);
+ font-size: var(--font-size-title);
+ line-height: var(--line-height-title);
+ font-weight: var(--font-weight-bold);
+ letter-spacing: var(--tracking-title);
+}
+
+.type-subtitle {
+ font-family: var(--font-family-display);
+ font-size: var(--font-size-subtitle);
+ line-height: var(--line-height-subtitle);
+ font-weight: var(--font-weight-semibold);
+ letter-spacing: var(--tracking-subtitle);
+}
+
+.type-body {
+ font-family: var(--font-family-sans);
+ font-size: var(--font-size-body);
+ line-height: var(--line-height-body);
+ font-weight: var(--font-weight-regular);
+ letter-spacing: var(--tracking-body);
+}
+
+.type-caption {
+ font-family: var(--font-family-sans);
+ font-size: var(--font-size-caption);
+ line-height: var(--line-height-caption);
+ font-weight: var(--font-weight-regular);
+ letter-spacing: var(--tracking-caption);
+}
+
+/* 数字统一用等宽数字，避免价格与编号在表格里跳动 */
+.tabular-nums {
+ font-family: var(--font-family-sans);
+ font-feature-settings: "tnum" 1;
+}

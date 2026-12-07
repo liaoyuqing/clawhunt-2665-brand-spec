@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 由 scripts/gen_layout_grids.py 按 layout/grid.json 现算生成，勿手工改数字。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="2146" viewBox="0 0 1240 2146" role="img" aria-label="海报 · 屏幕 12 栏网格">
+  <title>海报 · 屏幕 · 12 栏网格（1080 × 1920 px）</title>
+  <style>
+    .bg { fill: #F5F5F2; }
+    .board { fill: #FFFFFF; }
+    .col { fill: #E4572E; opacity: .10; }
+    .guide { fill: none; stroke: #1F2A44; stroke-opacity: .55; stroke-width: 1; stroke-dasharray: 6 6; }
+    .tick { stroke: #1F2A44; stroke-opacity: .35; stroke-width: 1; }
+    .head { font-family: 'Noto Sans SC', 'Source Han Sans SC', Inter, sans-serif; font-size: 18px; font-weight: 600; fill: #1F2A44; }
+    .sub { font-family: Inter, 'Noto Sans SC', sans-serif; font-size: 14px; fill: #6B7280; }
+    .dim { font-family: Inter, monospace; font-size: 18px; fill: #1F2A44; }
+    .dim-sm { font-family: Inter, monospace; font-size: 13px; fill: #1F2A44; }
+    .legend { font-family: Inter, 'Noto Sans SC', monospace; font-size: 15px; fill: #1F2A44; }
+  </style>
+  <rect class="bg" width="1240" height="2146"/>
+  <text class="head" x="80" y="44">海报 · 屏幕 · 12 栏网格</text>
+  <text class="sub" x="80" y="68">画板 1080 × 1920 px · 安全边距 = 短边 1080 × 6% = 64.8 px · 沟槽 24 px</text>
+  <rect class="board" x="80" y="110" width="1080" height="1920"/>
+  <rect class="col" x="144.8" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="226" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="307.2" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="388.4" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="469.6" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="550.8" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="632" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="713.2" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="794.4" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="875.6" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="956.8" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="col" x="1038" y="174.8" width="57.2" height="1790.4"/>
+  <rect class="guide" x="144.8" y="174.8" width="950.4" height="1790.4"/>
+  <line class="tick" x1="144.8" y1="168.8" x2="144.8" y2="174.8"/>
+  <line class="tick" x1="202" y1="168.8" x2="202" y2="174.8"/>
+  <line class="tick" x1="226" y1="168.8" x2="226" y2="174.8"/>
+  <line class="tick" x1="283.2" y1="168.8" x2="283.2" y2="174.8"/>
+  <line class="tick" x1="307.2" y1="168.8" x2="307.2" y2="174.8"/>
+  <line class="tick" x1="364.4" y1="168.8" x2="364.4" y2="174.8"/>
+  <line class="tick" x1="388.4" y1="168.8" x2="388.4" y2="174.8"/>
+  <line class="tick" x1="445.6" y1="168.8" x2="445.6" y2="174.8"/>
+  <line class="tick" x1="469.6" y1="168.8" x2="469.6" y2="174.8"/>
+  <line class="tick" x1="526.8" y1="168.8" x2="526.8" y2="174.8"/>
+  <line class="tick" x1="550.8" y1="168.8" x2="550.8" y2="174.8"/>
+  <line class="tick" x1="608" y1="168.8" x2="608" y2="174.8"/>
+  <line class="tick" x1="632" y1="168.8" x2="632" y2="174.8"/>
+  <line class="tick" x1="689.2" y1="168.8" x2="689.2" y2="174.8"/>
+  <line class="tick" x1="713.2" y1="168.8" x2="713.2" y2="174.8"/>
+  <line class="tick" x1="770.4" y1="168.8" x2="770.4" y2="174.8"/>
+  <line class="tick" x1="794.4" y1="168.8" x2="794.4" y2="174.8"/>
+  <line class="tick" x1="851.6" y1="168.8" x2="851.6" y2="174.8"/>
+  <line class="tick" x1="875.6" y1="168.8" x2="875.6" y2="174.8"/>
+  <line class="tick" x1="932.8" y1="168.8" x2="932.8" y2="174.8"/>
+  <line class="tick" x1="956.8" y1="168.8" x2="956.8" y2="174.8"/>
+  <line class="tick" x1="1014" y1="168.8" x2="1014" y2="174.8"/>
+  <line class="tick" x1="1038" y1="168.8" x2="1038" y2="174.8"/>
+  <line class="tick" x1="1095.2" y1="168.8" x2="1095.2" y2="174.8"/>
+  <text class="dim-sm" x="177.4" y="284.8" transform="rotate(-90 177.4 284.8)">栏宽 57.2</text>
+  <text class="dim-sm" x="217" y="284.8" transform="rotate(-90 217 284.8)">沟槽 24</text>
+  <text class="dim" x="80" y="2054">内容区 950.4 × 1790.4 px</text>
+  <text class="legend" x="80" y="2082">12 栏 = 12 × 57.2 + 11 × 24 = 950.4 px</text>
+  <text class="legend" x="80" y="2104">栏宽 = (内容宽 950.4 − 11 × 沟槽 24) / 12 = 57.2 px</text>
+  <text class="legend" x="80" y="2126">安全边距 = 短边 1080 × 6% = 64.8 px（四边相同）</text>
+</svg>

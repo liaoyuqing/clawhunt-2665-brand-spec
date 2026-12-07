@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 由 scripts/gen_color_assets.py 生成，勿手工编辑。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1216" height="428" viewBox="0 0 1216 428" role="img" aria-label="会员空间平台色板">
+  <title>会员空间平台色板（5 色，含 HEX / RGB / CMYK）</title>
+  <rect width="1216" height="428" fill="#FFFFFF"/>
+  <text x="40" y="52" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="20" font-weight="600" fill="#1F2A44">色板 · Palette v1.0</text>
+  <text x="40" y="76" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="12" fill="#6B7280">CMYK 为无 ICC 朴素换算值，印刷以打样为准</text>
+  <rect x="40" y="108" width="208" height="300" rx="6" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="40" y="108" width="208" height="150" rx="6" fill="#1F2A44"/>
+  <rect x="40" y="248" width="208" height="10" fill="#1F2A44"/>
+  <text x="56" y="290" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="15" font-weight="600" fill="#1F2A44">墨蓝 主色</text>
+  <text x="56" y="314" font-family="Inter, monospace" font-size="13" fill="#1F2A44">#1F2A44</text>
+  <text x="56" y="336" font-family="Inter, monospace" font-size="11" fill="#6B7280">RGB 31, 42, 68</text>
+  <text x="56" y="356" font-family="Inter, monospace" font-size="11" fill="#6B7280">CMYK 54% 38% 0% 73%</text>
+  <text x="56" y="380" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="11" fill="#6B7280">标题、正文、深底反白</text>
+  <rect x="272" y="108" width="208" height="300" rx="6" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="272" y="108" width="208" height="150" rx="6" fill="#E8DCC8"/>
+  <rect x="272" y="248" width="208" height="10" fill="#E8DCC8"/>
+  <text x="288" y="290" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="15" font-weight="600" fill="#1F2A44">暖砂 辅色</text>
+  <text x="288" y="314" font-family="Inter, monospace" font-size="13" fill="#1F2A44">#E8DCC8</text>
+  <text x="288" y="336" font-family="Inter, monospace" font-size="11" fill="#6B7280">RGB 232, 220, 200</text>
+  <text x="288" y="356" font-family="Inter, monospace" font-size="11" fill="#6B7280">CMYK 0% 5% 14% 9%</text>
+  <text x="288" y="380" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="11" fill="#6B7280">大面积底色、分区</text>
+  <rect x="504" y="108" width="208" height="300" rx="6" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="504" y="108" width="208" height="150" rx="6" fill="#E4572E"/>
+  <rect x="504" y="248" width="208" height="10" fill="#E4572E"/>
+  <text x="520" y="290" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="15" font-weight="600" fill="#1F2A44">珊瑚橙 强调色</text>
+  <text x="520" y="314" font-family="Inter, monospace" font-size="13" fill="#1F2A44">#E4572E</text>
+  <text x="520" y="336" font-family="Inter, monospace" font-size="11" fill="#6B7280">RGB 228, 87, 46</text>
+  <text x="520" y="356" font-family="Inter, monospace" font-size="11" fill="#6B7280">CMYK 0% 62% 80% 11%</text>
+  <text x="520" y="380" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="11" fill="#6B7280">强调图形与数字</text>
+  <rect x="736" y="108" width="208" height="300" rx="6" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="736" y="108" width="208" height="150" rx="6" fill="#6B7280"/>
+  <rect x="736" y="248" width="208" height="10" fill="#6B7280"/>
+  <text x="752" y="290" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="15" font-weight="600" fill="#1F2A44">中性灰 中性色</text>
+  <text x="752" y="314" font-family="Inter, monospace" font-size="13" fill="#1F2A44">#6B7280</text>
+  <text x="752" y="336" font-family="Inter, monospace" font-size="11" fill="#6B7280">RGB 107, 114, 128</text>
+  <text x="752" y="356" font-family="Inter, monospace" font-size="11" fill="#6B7280">CMYK 16% 11% 0% 50%</text>
+  <text x="752" y="380" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="11" fill="#6B7280">注释、分割线、图例</text>
+  <rect x="968" y="108" width="208" height="300" rx="6" fill="#FFFFFF" stroke="#E5E5E5"/>
+  <rect x="968" y="108" width="208" height="150" rx="6" fill="#F5F5F2"/>
+  <rect x="968" y="248" width="208" height="10" fill="#F5F5F2"/>
+  <text x="984" y="290" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="15" font-weight="600" fill="#1F2A44">浅底 背景色</text>
+  <text x="984" y="314" font-family="Inter, monospace" font-size="13" fill="#1F2A44">#F5F5F2</text>
+  <text x="984" y="336" font-family="Inter, monospace" font-size="11" fill="#6B7280">RGB 245, 245, 242</text>
+  <text x="984" y="356" font-family="Inter, monospace" font-size="11" fill="#6B7280">CMYK 0% 0% 1% 4%</text>
+  <text x="984" y="380" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="11" fill="#6B7280">页面与海报底色</text>
+</svg>

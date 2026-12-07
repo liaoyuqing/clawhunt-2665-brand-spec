@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 模板由 scripts/build_samples.py 注入 logo/logo.svg 的 defs 生成 samples/social-card-1080.svg。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1080" viewBox="0 0 1080 1080" role="img" aria-label="社交媒体方形模板">
+ <title>会员空间平台 · 社交媒体方形模板 1080 × 1080</title>
+ <defs><defs>
+ <!-- SYMBOL:logo-mark:START -->
+ <symbol id="logo-mark" viewBox="0 0 64 64">
+ <title>标识图形：空间环 + 会员点（彩色版）</title>
+ <path fill="currentColor" fill-rule="evenodd" d="M18 4h28a14 14 0 0 1 14 14v28a14 14 0 0 1-14 14H18A14 14 0 0 1 4 46V18A14 14 0 0 1 18 4Zm7 14a7 7 0 0 0-7 7v14a7 7 0 0 0 7 7h14a7 7 0 0 0 7-7V25a7 7 0 0 0-7-7H25Z"/>
+ <circle cx="32" cy="32" r="7" fill="#E4572E"/>
+ </symbol>
+ <!-- SYMBOL:logo-mark:END -->
+
+ <!-- SYMBOL:logo-mark-mono:START -->
+ <symbol id="logo-mark-mono" viewBox="0 0 64 64">
+ <title>标识图形：空间环 + 会员点（单色版）</title>
+ <path fill="currentColor" fill-rule="evenodd" d="M18 4h28a14 14 0 0 1 14 14v28a14 14 0 0 1-14 14H18A14 14 0 0 1 4 46V18A14 14 0 0 1 18 4Zm4 28a10 10 0 1 0 20 0 10 10 0 1 0-20 0Z"/>
+ </symbol>
+ <!-- SYMBOL:logo-mark-mono:END -->
+
+ <!-- SYMBOL:logo-horizontal:START -->
+ <symbol id="logo-horizontal" viewBox="0 0 396 96">
+ <title>会员空间平台 · 横版组合</title>
+ <use href="#logo-mark" x="8" y="16" width="64" height="64"/>
+ <text x="88" y="61" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-horizontal:END -->
+
+ <!-- SYMBOL:logo-vertical:START -->
+ <symbol id="logo-vertical" viewBox="0 0 288 200">
+ <title>会员空间平台 · 竖版组合</title>
+ <use href="#logo-mark" x="96" y="8" width="96" height="96"/>
+ <text x="144" y="168" text-anchor="middle" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-vertical:END -->
+
+ <!-- SYMBOL:logo-mono:START -->
+ <symbol id="logo-mono" viewBox="0 0 396 96">
+ <title>会员空间平台 · 单色组合</title>
+ <use href="#logo-mark-mono" x="8" y="16" width="64" height="64"/>
+ <text x="88" y="61" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-mono:END -->
+ </defs><defs>
+ <symbol id="shape-arc-quarter" viewBox="0 0 96 96">
+ <title>四分之一圆环</title>
+ <path d="M16 80A64 64 0 0 1 80 16" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="shape-dot-matrix" viewBox="0 0 96 96">
+ <title>九点矩阵</title>
+ <circle cx="24" cy="24" r="5" fill="currentColor"/>
+ <circle cx="48" cy="24" r="5" fill="currentColor"/>
+ <circle cx="72" cy="24" r="5" fill="currentColor"/>
+ <circle cx="24" cy="48" r="5" fill="currentColor"/>
+ <circle cx="48" cy="48" r="5" fill="currentColor"/>
+ <circle cx="72" cy="48" r="5" fill="currentColor"/>
+ <circle cx="24" cy="72" r="5" fill="currentColor"/>
+ <circle cx="48" cy="72" r="5" fill="currentColor"/>
+ <circle cx="72" cy="72" r="5" fill="currentColor"/>
+ </symbol>
+ <symbol id="shape-diagonal-bar" viewBox="0 0 96 96">
+ <title>斜切条</title>
+ <polygon points="18,78 46,18 78,18 50,78" fill="currentColor"/>
+ </symbol>
+ <symbol id="shape-frame-nested" viewBox="0 0 96 96">
+ <title>双层边框</title>
+ <rect x="10" y="10" width="76" height="76" rx="10" fill="none" stroke="currentColor" stroke-width="8"/>
+ <rect x="32" y="32" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="4"/>
+ </symbol>
+ <symbol id="shape-orbit-dot" viewBox="0 0 96 96">
+ <title>轨道点</title>
+ <circle cx="48" cy="48" r="34" fill="none" stroke="currentColor" stroke-width="8"/>
+ <circle cx="48" cy="48" r="9" fill="currentColor"/>
+ </symbol>
+ <symbol id="shape-corner-bracket" viewBox="0 0 96 96">
+ <title>对角括线</title>
+ <path d="M24 44V36a12 12 0 0 1 12-12h8" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+ <path d="M72 52v8a12 12 0 0 1-12 12h-8" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="shape-triangle-stack" viewBox="0 0 96 96">
+ <title>三角堆叠</title>
+ <polygon points="48,12 80,68 16,68" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>
+ <polygon points="48,40 66,72 30,72" fill="currentColor"/>
+ </symbol>
+ <symbol id="shape-capsule-row" viewBox="0 0 96 96">
+ <title>胶囊列</title>
+ <rect x="10" y="22" width="76" height="12" rx="6" fill="currentColor"/>
+ <rect x="10" y="42" width="76" height="12" rx="6" fill="currentColor"/>
+ <rect x="10" y="62" width="76" height="12" rx="6" fill="currentColor"/>
+ </symbol>
+ </defs></defs>
+ <rect width="1080" height="1080" fill="#1F2A44"/>
+ <use href="#logo-mono" x="72" y="72" width="277.2" height="67.2" color="#F5F5F2"/>
+ <use href="#shape-arc-quarter" x="880" y="64" width="128" height="128" color="#E4572E"/>
+ <text x="72" y="620" font-family="Inter, sans-serif" font-size="220" font-weight="700" fill="#F5F5F2" letter-spacing="-6">100<tspan fill="#E4572E">+</tspan></text>
+ <text x="72" y="700" font-family="'Noto Sans SC', sans-serif" font-size="34" font-weight="600" fill="#E8DCC8">家会员企业，在同一个空间里</text>
+ <text x="72" y="762" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="20" fill="#E8DCC8" fill-opacity=".8">会员数据 · 资源对接 · 知识库 · 招商协同</text>
+ <line x1="72" y1="936" x2="1008" y2="936" stroke="#E8DCC8" stroke-opacity=".35" stroke-width="1"/>
+ <text x="72" y="972" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="18" fill="#E8DCC8">会员空间平台 · 2026 上线预览</text>
+ <text x="1008" y="972" text-anchor="end" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="18" fill="#6B7280">PLACEHOLDER</text>
+</svg>

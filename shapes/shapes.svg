@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 辅助图形组件库：8 个可编辑矢量图形，全部以 symbol 定义，fill/stroke 均为 currentColor，可任意换色缩放。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1192" height="810" viewBox="0 0 1192 810" role="img" aria-label="辅助图形组件库">
+ <title>会员空间平台 · 辅助图形组件（8 个）</title>
+ <desc>每个图形都是可编辑的 path / circle / rect / polygon，无位图、无描边转曲，改色只需改 currentColor。</desc>
+ <style>
+ .bg { fill: #F5F5F2; }
+ .card-title { font-family: "Noto Sans SC", Inter, sans-serif; font-size: 15px; font-weight: 600; fill: #1F2A44; }
+ .card-id { font-family: Inter, monospace; font-size: 11px; fill: #E4572E; }
+ .card-desc { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 11px; fill: #6B7280; }
+ .head { font-family: "Noto Sans SC", Inter, sans-serif; font-size: 20px; font-weight: 600; fill: #1F2A44; }
+ .sub { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 12px; fill: #6B7280; }
+ </style>
+ <rect class="bg" width="1192" height="810"/>
+ <text x="40" y="54" class="head">辅助图形 · Shape Library v1.0</text>
+ <text x="40" y="80" class="sub">8 个可延展几何图形 · 全部为可编辑矢量（path / circle / rect / polygon）· 统一 currentColor 换色 · 等比缩放不失真</text>
+
+ <defs>
+ <symbol id="shape-arc-quarter" viewBox="0 0 96 96">
+ <title>四分之一圆环</title>
+ <path d="M16 80A64 64 0 0 1 80 16" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="shape-dot-matrix" viewBox="0 0 96 96">
+ <title>九点矩阵</title>
+ <circle cx="24" cy="24" r="5" fill="currentColor"/>
+ <circle cx="48" cy="24" r="5" fill="currentColor"/>
+ <circle cx="72" cy="24" r="5" fill="currentColor"/>
+ <circle cx="24" cy="48" r="5" fill="currentColor"/>
+ <circle cx="48" cy="48" r="5" fill="currentColor"/>
+ <circle cx="72" cy="48" r="5" fill="currentColor"/>
+ <circle cx="24" cy="72" r="5" fill="currentColor"/>
+ <circle cx="48" cy="72" r="5" fill="currentColor"/>
+ <circle cx="72" cy="72" r="5" fill="currentColor"/>
+ </symbol>
+ <symbol id="shape-diagonal-bar" viewBox="0 0 96 96">
+ <title>斜切条</title>
+ <polygon points="18,78 46,18 78,18 50,78" fill="currentColor"/>
+ </symbol>
+ <symbol id="shape-frame-nested" viewBox="0 0 96 96">
+ <title>双层边框</title>
+ <rect x="10" y="10" width="76" height="76" rx="10" fill="none" stroke="currentColor" stroke-width="8"/>
+ <rect x="32" y="32" width="32" height="32" rx="4" fill="none" stroke="currentColor" stroke-width="4"/>
+ </symbol>
+ <symbol id="shape-orbit-dot" viewBox="0 0 96 96">
+ <title>轨道点</title>
+ <circle cx="48" cy="48" r="34" fill="none" stroke="currentColor" stroke-width="8"/>
+ <circle cx="48" cy="48" r="9" fill="currentColor"/>
+ </symbol>
+ <symbol id="shape-corner-bracket" viewBox="0 0 96 96">
+ <title>对角括线</title>
+ <path d="M24 44V36a12 12 0 0 1 12-12h8" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+ <path d="M72 52v8a12 12 0 0 1-12 12h-8" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="round"/>
+ </symbol>
+ <symbol id="shape-triangle-stack" viewBox="0 0 96 96">
+ <title>三角堆叠</title>
+ <polygon points="48,12 80,68 16,68" fill="none" stroke="currentColor" stroke-width="6" stroke-linejoin="round"/>
+ <polygon points="48,40 66,72 30,72" fill="currentColor"/>
+ </symbol>
+ <symbol id="shape-capsule-row" viewBox="0 0 96 96">
+ <title>胶囊列</title>
+ <rect x="10" y="22" width="76" height="12" rx="6" fill="currentColor"/>
+ <rect x="10" y="42" width="76" height="12" rx="6" fill="currentColor"/>
+ <rect x="10" y="62" width="76" height="12" rx="6" fill="currentColor"/>
+ </symbol>
+ </defs>
+
+ <g>
+ <rect x="40" y="128" width="260" height="300" rx="6" fill="#FFFFFF"/>
+ <use href="#shape-arc-quarter" x="100" y="156" width="140" height="140" color="#1F2A44"/>
+ <text x="60" y="336" class="card-title">四分之一圆环</text>
+ <text x="60" y="358" class="card-id">shape-arc-quarter</text>
+ <text x="60" y="382" class="card-desc">弧线切口，用于版式转角与图片遮罩</text>
+ <text x="60" y="404" class="card-desc">海报右下角裁切、社交媒体模板的头图转折</text>
+ </g>
+ <g>
+ <rect x="324" y="128" width="260" height="300" rx="6" fill="#FFFFFF"/>
+ <use href="#shape-dot-matrix" x="384" y="156" width="140" height="140" color="#1F2A44"/>
+ <text x="344" y="336" class="card-title">九点矩阵</text>
+ <text x="344" y="358" class="card-id">shape-dot-matrix</text>
+ <text x="344" y="382" class="card-desc">低密度纹理，用于大面积留白填充</text>
+ <text x="344" y="404" class="card-desc">欢迎包封面、深底页面的底纹</text>
+ </g>
+ <g>
+ <rect x="608" y="128" width="260" height="300" rx="6" fill="#FFFFFF"/>
+ <use href="#shape-diagonal-bar" x="668" y="156" width="140" height="140" color="#1F2A44"/>
+ <text x="628" y="336" class="card-title">斜切条</text>
+ <text x="628" y="358" class="card-id">shape-diagonal-bar</text>
+ <text x="628" y="382" class="card-desc">方向性色块，用于引导视线</text>
+ <text x="628" y="404" class="card-desc">活动物料的标题底衬、邮件头图</text>
+ </g>
+ <g>
+ <rect x="892" y="128" width="260" height="300" rx="6" fill="#FFFFFF"/>
+ <use href="#shape-frame-nested" x="952" y="156" width="140" height="140" color="#1F2A44"/>
+ <text x="912" y="336" class="card-title">双层边框</text>
+ <text x="912" y="358" class="card-id">shape-frame-nested</text>
+ <text x="912" y="382" class="card-desc">框定内容区，呼应标识的空间环</text>
+ <text x="912" y="404" class="card-desc">导视牌、证书与外框</text>
+ </g>
+ <g>
+ <rect x="40" y="460" width="260" height="300" rx="6" fill="#FFFFFF"/>
+ <use href="#shape-orbit-dot" x="100" y="488" width="140" height="140" color="#1F2A44"/>
+ <text x="60" y="668" class="card-title">轨道点</text>
+ <text x="60" y="690" class="card-id">shape-orbit-dot</text>
+ <text x="60" y="714" class="card-desc">单点聚焦，标记重点条目</text>
+ <text x="60" y="736" class="card-desc">数据看板、目录页的序号底板</text>
+ </g>
+ <g>
+ <rect x="324" y="460" width="260" height="300" rx="6" fill="#FFFFFF"/>
+ <use href="#shape-corner-bracket" x="384" y="488" width="140" height="140" color="#1F2A44"/>
+ <text x="344" y="668" class="card-title">对角括线</text>
+ <text x="344" y="690" class="card-id">shape-corner-bracket</text>
+ <text x="344" y="714" class="card-desc">开合关系，用于强调局部</text>
+ <text x="344" y="736" class="card-desc">海报四角的取景框、卡片高亮</text>
+ </g>
+ <g>
+ <rect x="608" y="460" width="260" height="300" rx="6" fill="#FFFFFF"/>
+ <use href="#shape-triangle-stack" x="668" y="488" width="140" height="140" color="#1F2A44"/>
+ <text x="628" y="668" class="card-title">三角堆叠</text>
+ <text x="628" y="690" class="card-id">shape-triangle-stack</text>
+ <text x="628" y="714" class="card-desc">层级与增长，用于数据图形</text>
+ <text x="628" y="736" class="card-desc">招商物料的增长示意、社媒数字卡</text>
+ </g>
+ <g>
+ <rect x="892" y="460" width="260" height="300" rx="6" fill="#FFFFFF"/>
+ <use href="#shape-capsule-row" x="952" y="488" width="140" height="140" color="#1F2A44"/>
+ <text x="912" y="668" class="card-title">胶囊列</text>
+ <text x="912" y="690" class="card-id">shape-capsule-row</text>
+ <text x="912" y="714" class="card-desc">节奏排列，用于列表与图例</text>
+ <text x="912" y="736" class="card-desc">议程表、会员权益清单的行首标记</text>
+ </g>
+</svg>

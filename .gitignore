@@ -1,0 +1,10 @@
+# 构建缓存（字体、浏览器缓存、演示副本），不进仓库
+.cache/
+__pycache__/
+*.pyc
+node_modules/
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+*.tmp

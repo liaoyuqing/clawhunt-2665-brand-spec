@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "name": "会员空间平台 · 辅助图形清单",
+    "version": "1.0",
+    "source": "shapes/shapes.svg",
+    "count": 8,
+    "note": "每个图形在 shapes/shapes.svg 中以 <symbol> 定义，id 与下表一一对应；fill/stroke 使用 currentColor，换色只需设置外层 color。"
+  },
+  "shapes": [
+    {
+      "index": 1,
+      "id": "shape-arc-quarter",
+      "name_zh": "四分之一圆环",
+      "name_en": "Arc quarter",
+      "purpose": "弧线切口，用于版式转角与图片遮罩",
+      "usage": "海报右下角裁切、社交媒体模板的头图转折",
+      "scalable": true,
+      "recolorable": "currentColor",
+      "editable_vector": true
+    },
+    {
+      "index": 2,
+      "id": "shape-dot-matrix",
+      "name_zh": "九点矩阵",
+      "name_en": "Dot matrix",
+      "purpose": "低密度纹理，用于大面积留白填充",
+      "usage": "欢迎包封面、深底页面的底纹",
+      "scalable": true,
+      "recolorable": "currentColor",
+      "editable_vector": true
+    },
+    {
+      "index": 3,
+      "id": "shape-diagonal-bar",
+      "name_zh": "斜切条",
+      "name_en": "Diagonal bar",
+      "purpose": "方向性色块，用于引导视线",
+      "usage": "活动物料的标题底衬、邮件头图",
+      "scalable": true,
+      "recolorable": "currentColor",
+      "editable_vector": true
+    },
+    {
+      "index": 4,
+      "id": "shape-frame-nested",
+      "name_zh": "双层边框",
+      "name_en": "Nested frame",
+      "purpose": "框定内容区，呼应标识的空间环",
+      "usage": "导视牌、证书与外框",
+      "scalable": true,
+      "recolorable": "currentColor",
+      "editable_vector": true
+    },
+    {
+      "index": 5,
+      "id": "shape-orbit-dot",
+      "name_zh": "轨道点",
+      "name_en": "Orbit dot",
+      "purpose": "单点聚焦，标记重点条目",
+      "usage": "数据看板、目录页的序号底板",
+      "scalable": true,
+      "recolorable": "currentColor",
+      "editable_vector": true
+    },
+    {
+      "index": 6,
+      "id": "shape-corner-bracket",
+      "name_zh": "对角括线",
+      "name_en": "Corner bracket",
+      "purpose": "开合关系，用于强调局部",
+      "usage": "海报四角的取景框、卡片高亮",
+      "scalable": true,
+      "recolorable": "currentColor",
+      "editable_vector": true
+    },
+    {
+      "index": 7,
+      "id": "shape-triangle-stack",
+      "name_zh": "三角堆叠",
+      "name_en": "Triangle stack",
+      "purpose": "层级与增长，用于数据图形",
+      "usage": "招商物料的增长示意、社媒数字卡",
+      "scalable": true,
+      "recolorable": "currentColor",
+      "editable_vector": true
+    },
+    {
+      "index": 8,
+      "id": "shape-capsule-row",
+      "name_zh": "胶囊列",
+      "name_en": "Capsule row",
+      "purpose": "节奏排列，用于列表与图例",
+      "usage": "议程表、会员权益清单的行首标记",
+      "scalable": true,
+      "recolorable": "currentColor",
+      "editable_vector": true
+    }
+  ]
+}

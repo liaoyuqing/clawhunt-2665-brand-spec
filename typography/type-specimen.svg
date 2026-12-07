@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 字号阶梯示意：4 级字号、行高与字重。数值与 typography/tokens.json 一致。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="780" viewBox="0 0 1240 780" role="img" aria-label="字号阶梯示意">
+ <title>会员空间平台 · 字号阶梯（4 级）</title>
+ <style>
+ .bg { fill: #F5F5F2; }
+ .label { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 13px; font-weight: 600; fill: #1F2A44; }
+ .spec { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 12px; fill: #6B7280; }
+ .h1 { font-family: "Noto Sans SC", Inter, sans-serif; font-size: 48px; font-weight: 700; letter-spacing: 1px; fill: #1F2A44; }
+ .h2 { font-family: "Noto Sans SC", Inter, sans-serif; font-size: 32px; font-weight: 600; letter-spacing: .5px; fill: #1F2A44; }
+ .body { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 20px; font-weight: 400; fill: #1F2A44; }
+ .caption { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 14px; letter-spacing: .28px; fill: #6B7280; }
+ .rule { stroke: #E8DCC8; stroke-width: 1; }
+ .accent { fill: #E4572E; }
+ </style>
+ <rect class="bg" width="1240" height="780"/>
+ <text x="48" y="52" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="20" font-weight="600" fill="#1F2A44">字体 · 字号阶梯 / Type Scale v1.0</text>
+ <text x="48" y="78" class="spec">Noto Sans SC（中文黑体，OFL）+ Inter（西文无衬线，OFL）· 基准 20 px · 逐级比例 1.5 / 1.6 / 1.43</text>
+
+ <line class="rule" x1="48" y1="108" x2="1192" y2="108"/>
+ <rect class="accent" x="48" y="128" width="6" height="6"/>
+ <text x="66" y="136" class="label">01 标题 Title</text>
+ <text x="66" y="156" class="spec">48 px / 36 pt · 行高 60 · 字重 700 · 字距 +2%</text>
+ <text x="48" y="222" class="h1">把资源，连接成生意</text>
+ <text x="1150" y="222" class="h1" fill="#E8DCC8" text-anchor="end">48</text>
+
+ <line class="rule" x1="48" y1="266" x2="1192" y2="266"/>
+ <rect class="accent" x="48" y="286" width="6" height="6"/>
+ <text x="66" y="294" class="label">02 副标题 Subtitle</text>
+ <text x="66" y="314" class="spec">32 px / 24 pt · 行高 44 · 字重 600 · 字距 +1.5%</text>
+ <text x="48" y="374" class="h2">会员空间平台 · 上线物料基础规范</text>
+ <text x="1150" y="374" class="h2" fill="#E8DCC8" text-anchor="end">32</text>
+
+ <line class="rule" x1="48" y1="416" x2="1192" y2="416"/>
+ <rect class="accent" x="48" y="436" width="6" height="6"/>
+ <text x="66" y="444" class="label">03 正文 Body</text>
+ <text x="66" y="464" class="spec">20 px / 15 pt · 行高 32 · 字重 400 · 字距 0 · 每行 ≤ 36 个汉字</text>
+ <text x="48" y="514" class="body">本规范用于海报、社交媒体、邮件、欢迎包与导视物料。</text>
+ <text x="48" y="546" class="body">所有物料共用 5 个品牌色与同一套 12 栏网格。</text>
+ <text x="1150" y="524" class="body" fill="#E8DCC8" text-anchor="end">20</text>
+
+ <line class="rule" x1="48" y1="592" x2="1192" y2="592"/>
+ <rect class="accent" x="48" y="612" width="6" height="6"/>
+ <text x="66" y="620" class="label">04 注释 Caption</text>
+ <text x="66" y="640" class="spec">14 px / 10.5 pt · 行高 20 · 字重 400 · 字距 +2% · 屏幕最小 14 px，印刷最小 7 pt</text>
+ <text x="48" y="676" class="caption">版本 v1.0 · 2026-12 · 仅用于占位与版式验证，正式标识确定后整体替换</text>
+ <text x="1150" y="676" class="caption" fill="#E8DCC8" text-anchor="end">14</text>
+
+ <line class="rule" x1="48" y1="712" x2="1192" y2="712"/>
+ <text x="48" y="740" class="spec">中西文混排：Inter 在前负责西文与数字，Noto Sans SC 负责汉字；数字启用等宽特性 tnum，表格与价格不跳动。</text>
+</svg>

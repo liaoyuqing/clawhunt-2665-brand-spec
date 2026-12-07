@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 由 scripts/gen_layout_grids.py 按 layout/grid.json 现算生成，勿手工改数字。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="674" height="646" viewBox="0 0 674 646" role="img" aria-label="海报 · A2 印刷 12 栏网格">
+  <title>海报 · A2 印刷 · 12 栏网格（594 × 420 mm）</title>
+  <style>
+    .bg { fill: #F5F5F2; }
+    .board { fill: #FFFFFF; }
+    .col { fill: #E4572E; opacity: .10; }
+    .guide { fill: none; stroke: #1F2A44; stroke-opacity: .55; stroke-width: 1; stroke-dasharray: 6 6; }
+    .tick { stroke: #1F2A44; stroke-opacity: .35; stroke-width: 1; }
+    .head { font-family: 'Noto Sans SC', 'Source Han Sans SC', Inter, sans-serif; font-size: 18px; font-weight: 600; fill: #1F2A44; }
+    .sub { font-family: Inter, 'Noto Sans SC', sans-serif; font-size: 14px; fill: #6B7280; }
+    .dim { font-family: Inter, monospace; font-size: 18px; fill: #1F2A44; }
+    .dim-sm { font-family: Inter, monospace; font-size: 13px; fill: #1F2A44; }
+    .legend { font-family: Inter, 'Noto Sans SC', monospace; font-size: 15px; fill: #1F2A44; }
+  </style>
+  <rect class="bg" width="674" height="646"/>
+  <text class="head" x="40" y="44">海报 · A2 印刷 · 12 栏网格</text>
+  <text class="sub" x="40" y="68">画板 594 × 420 mm · 安全边距 = 短边 420 × 6% = 25.2 mm · 沟槽 6 mm</text>
+  <rect class="board" x="40" y="110" width="594" height="420"/>
+  <rect class="col" x="65.2" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="111" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="156.8" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="202.6" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="248.4" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="294.2" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="340" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="385.8" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="431.6" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="477.4" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="523.2" y="135.2" width="39.8" height="369.6"/>
+  <rect class="col" x="569" y="135.2" width="39.8" height="369.6"/>
+  <rect class="guide" x="65.2" y="135.2" width="543.6" height="369.6"/>
+  <line class="tick" x1="65.2" y1="129.2" x2="65.2" y2="135.2"/>
+  <line class="tick" x1="105" y1="129.2" x2="105" y2="135.2"/>
+  <line class="tick" x1="111" y1="129.2" x2="111" y2="135.2"/>
+  <line class="tick" x1="150.8" y1="129.2" x2="150.8" y2="135.2"/>
+  <line class="tick" x1="156.8" y1="129.2" x2="156.8" y2="135.2"/>
+  <line class="tick" x1="196.6" y1="129.2" x2="196.6" y2="135.2"/>
+  <line class="tick" x1="202.6" y1="129.2" x2="202.6" y2="135.2"/>
+  <line class="tick" x1="242.4" y1="129.2" x2="242.4" y2="135.2"/>
+  <line class="tick" x1="248.4" y1="129.2" x2="248.4" y2="135.2"/>
+  <line class="tick" x1="288.2" y1="129.2" x2="288.2" y2="135.2"/>
+  <line class="tick" x1="294.2" y1="129.2" x2="294.2" y2="135.2"/>
+  <line class="tick" x1="334" y1="129.2" x2="334" y2="135.2"/>
+  <line class="tick" x1="340" y1="129.2" x2="340" y2="135.2"/>
+  <line class="tick" x1="379.8" y1="129.2" x2="379.8" y2="135.2"/>
+  <line class="tick" x1="385.8" y1="129.2" x2="385.8" y2="135.2"/>
+  <line class="tick" x1="425.6" y1="129.2" x2="425.6" y2="135.2"/>
+  <line class="tick" x1="431.6" y1="129.2" x2="431.6" y2="135.2"/>
+  <line class="tick" x1="471.4" y1="129.2" x2="471.4" y2="135.2"/>
+  <line class="tick" x1="477.4" y1="129.2" x2="477.4" y2="135.2"/>
+  <line class="tick" x1="517.2" y1="129.2" x2="517.2" y2="135.2"/>
+  <line class="tick" x1="523.2" y1="129.2" x2="523.2" y2="135.2"/>
+  <line class="tick" x1="563" y1="129.2" x2="563" y2="135.2"/>
+  <line class="tick" x1="569" y1="129.2" x2="569" y2="135.2"/>
+  <line class="tick" x1="608.8" y1="129.2" x2="608.8" y2="135.2"/>
+  <text class="dim-sm" x="89.1" y="245.2" transform="rotate(-90 89.1 245.2)">栏宽 39.8</text>
+  <text class="dim-sm" x="111" y="245.2" transform="rotate(-90 111 245.2)">沟槽 6</text>
+  <text class="dim" x="40" y="554">内容区 543.6 × 369.6 mm</text>
+  <text class="legend" x="40" y="582">12 栏 = 12 × 39.8 + 11 × 6 = 543.6 mm</text>
+  <text class="legend" x="40" y="604">栏宽 = (内容宽 543.6 − 11 × 沟槽 6) / 12 = 39.8 mm</text>
+  <text class="legend" x="40" y="626">安全边距 = 短边 420 × 6% = 25.2 mm（四边相同）</text>
+</svg>

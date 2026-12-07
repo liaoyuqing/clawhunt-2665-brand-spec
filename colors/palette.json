@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "name": "会员空间平台 · 上线物料色板",
+    "version": "1.0",
+    "note": "本文件是色板的手写来源；colors/colors.json、colors/colors.csv、colors/palette.svg 由 scripts/gen_color_assets.py 生成。"
+  },
+  "colors": [
+    {
+      "key": "ink-blue",
+      "name_zh": "墨蓝",
+      "hex": "#1F2A44",
+      "role": "主色",
+      "usage": "标题、正文、深底反白、标识主形",
+      "usage_short": "标题、正文、深底反白"
+    },
+    {
+      "key": "warm-sand",
+      "name_zh": "暖砂",
+      "hex": "#E8DCC8",
+      "role": "辅色",
+      "usage": "大面积底色、分区、深底上的次级文字",
+      "usage_short": "大面积底色、分区"
+    },
+    {
+      "key": "coral",
+      "name_zh": "珊瑚橙",
+      "hex": "#E4572E",
+      "role": "强调色",
+      "usage": "强调图形、数字、按钮描边；不用于正文",
+      "usage_short": "强调图形与数字"
+    },
+    {
+      "key": "neutral-gray",
+      "name_zh": "中性灰",
+      "hex": "#6B7280",
+      "role": "中性色",
+      "usage": "注释文字、分割线、图例",
+      "usage_short": "注释、分割线、图例"
+    },
+    {
+      "key": "paper",
+      "name_zh": "浅底",
+      "hex": "#F5F5F2",
+      "role": "背景色",
+      "usage": "页面与海报底色、卡片底",
+      "usage_short": "页面与海报底色"
+    }
+  ],
+  "pairs": [
+    {
+      "fg": "ink-blue",
+      "bg": "paper",
+      "label": "墨蓝 / 浅底",
+      "usage": "正文、标题（默认组合）"
+    },
+    {
+      "fg": "ink-blue",
+      "bg": "warm-sand",
+      "label": "墨蓝 / 暖砂",
+      "usage": "暖色分区上的标题与正文"
+    },
+    {
+      "fg": "ink-blue",
+      "bg": "white",
+      "label": "墨蓝 / 纯白",
+      "usage": "卡片、邮件正文"
+    },
+    {
+      "fg": "warm-sand",
+      "bg": "ink-blue",
+      "label": "暖砂 / 墨蓝",
+      "usage": "深底海报的副标题与说明"
+    },
+    {
+      "fg": "paper",
+      "bg": "ink-blue",
+      "label": "浅底 / 墨蓝",
+      "usage": "深底海报的正文与条目"
+    },
+    {
+      "fg": "white",
+      "bg": "ink-blue",
+      "label": "纯白 / 墨蓝",
+      "usage": "深底反白标题、按钮文字"
+    },
+    {
+      "fg": "neutral-gray",
+      "bg": "white",
+      "label": "中性灰 / 纯白",
+      "usage": "纯白底上的注释文字"
+    },
+    {
+      "fg": "neutral-gray",
+      "bg": "paper",
+      "label": "中性灰 / 浅底",
+      "usage": "仅限大号文字或图形（正文不达标）"
+    },
+    {
+      "fg": "coral",
+      "bg": "ink-blue",
+      "label": "珊瑚橙 / 墨蓝",
+      "usage": "仅限 24px 以上大字与图形"
+    },
+    {
+      "fg": "coral",
+      "bg": "paper",
+      "label": "珊瑚橙 / 浅底",
+      "usage": "仅限图形与色块，不做文字"
+    }
+  ],
+  "print_notes": [
+    "CMYK 为无 ICC 条件下的朴素换算值，用于示意与打样沟通；正式印刷以印厂 ICC 打样为准。",
+    "小字号正文建议单黑 K100 或按印厂要求处理，避免四色套印导致的文字发虚。",
+    "珊瑚橙在 CMYK 中偏暗，荧光/专色需求按印厂色卡另行匹配，不在本规范内定义专色号。"
+  ]
+}

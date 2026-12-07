@@ -1,0 +1,281 @@
+{
+  "meta": {
+    "name": "会员空间平台 · 上线物料色板",
+    "version": "1.0",
+    "source": "colors/palette.json",
+    "generator": "scripts/gen_color_assets.py",
+    "cmyk_method": "naive-rgb-to-cmyk",
+    "cmyk_formula": "K = 1 - max(R',G',B')；C = (1-R'-K)/(1-K)；M = (1-G'-K)/(1-K)；Y = (1-B'-K)/(1-K)，其中 R'=R/255 等；为无 ICC 的朴素换算，K=1 时 C=M=Y=0。",
+    "cmyk_disclaimer": "无 ICC 配置下的换算值，印刷前须由印厂按实际纸墨与 ICC 打样校准；本表不可直接当作印厂最终分色值。",
+    "contrast_method": "WCAG 2.1：L = 0.2126R + 0.7152G + 0.0722B（sRGB 线性化后），对比度 = (L1+0.05)/(L2+0.05)，L1 为较亮色。",
+    "contrast_threshold": {
+      "body_text": 4.5,
+      "large_text": 3.0,
+      "graphics": 3.0
+    },
+    "print_notes": [
+      "CMYK 为无 ICC 条件下的朴素换算值，用于示意与打样沟通；正式印刷以印厂 ICC 打样为准。",
+      "小字号正文建议单黑 K100 或按印厂要求处理，避免四色套印导致的文字发虚。",
+      "珊瑚橙在 CMYK 中偏暗，荧光/专色需求按印厂色卡另行匹配，不在本规范内定义专色号。"
+    ]
+  },
+  "colors": [
+    {
+      "key": "ink-blue",
+      "name_zh": "墨蓝",
+      "hex": "#1F2A44",
+      "rgb": {
+        "r": 31,
+        "g": 42,
+        "b": 68
+      },
+      "rgb_css": "rgb(31, 42, 68)",
+      "cmyk": {
+        "c": 54,
+        "m": 38,
+        "y": 0,
+        "k": 73
+      },
+      "cmyk_exact": {
+        "c": 54.4,
+        "m": 38.2,
+        "y": 0.0,
+        "k": 73.3
+      },
+      "cmyk_css": "cmyk(54%, 38%, 0%, 73%)",
+      "role": "主色",
+      "usage": "标题、正文、深底反白、标识主形",
+      "usage_short": "标题、正文、深底反白"
+    },
+    {
+      "key": "warm-sand",
+      "name_zh": "暖砂",
+      "hex": "#E8DCC8",
+      "rgb": {
+        "r": 232,
+        "g": 220,
+        "b": 200
+      },
+      "rgb_css": "rgb(232, 220, 200)",
+      "cmyk": {
+        "c": 0,
+        "m": 5,
+        "y": 14,
+        "k": 9
+      },
+      "cmyk_exact": {
+        "c": 0.0,
+        "m": 5.2,
+        "y": 13.8,
+        "k": 9.0
+      },
+      "cmyk_css": "cmyk(0%, 5%, 14%, 9%)",
+      "role": "辅色",
+      "usage": "大面积底色、分区、深底上的次级文字",
+      "usage_short": "大面积底色、分区"
+    },
+    {
+      "key": "coral",
+      "name_zh": "珊瑚橙",
+      "hex": "#E4572E",
+      "rgb": {
+        "r": 228,
+        "g": 87,
+        "b": 46
+      },
+      "rgb_css": "rgb(228, 87, 46)",
+      "cmyk": {
+        "c": 0,
+        "m": 62,
+        "y": 80,
+        "k": 11
+      },
+      "cmyk_exact": {
+        "c": 0.0,
+        "m": 61.8,
+        "y": 79.8,
+        "k": 10.6
+      },
+      "cmyk_css": "cmyk(0%, 62%, 80%, 11%)",
+      "role": "强调色",
+      "usage": "强调图形、数字、按钮描边；不用于正文",
+      "usage_short": "强调图形与数字"
+    },
+    {
+      "key": "neutral-gray",
+      "name_zh": "中性灰",
+      "hex": "#6B7280",
+      "rgb": {
+        "r": 107,
+        "g": 114,
+        "b": 128
+      },
+      "rgb_css": "rgb(107, 114, 128)",
+      "cmyk": {
+        "c": 16,
+        "m": 11,
+        "y": 0,
+        "k": 50
+      },
+      "cmyk_exact": {
+        "c": 16.4,
+        "m": 10.9,
+        "y": 0.0,
+        "k": 49.8
+      },
+      "cmyk_css": "cmyk(16%, 11%, 0%, 50%)",
+      "role": "中性色",
+      "usage": "注释文字、分割线、图例",
+      "usage_short": "注释、分割线、图例"
+    },
+    {
+      "key": "paper",
+      "name_zh": "浅底",
+      "hex": "#F5F5F2",
+      "rgb": {
+        "r": 245,
+        "g": 245,
+        "b": 242
+      },
+      "rgb_css": "rgb(245, 245, 242)",
+      "cmyk": {
+        "c": 0,
+        "m": 0,
+        "y": 1,
+        "k": 4
+      },
+      "cmyk_exact": {
+        "c": 0.0,
+        "m": 0.0,
+        "y": 1.2,
+        "k": 3.9
+      },
+      "cmyk_css": "cmyk(0%, 0%, 1%, 4%)",
+      "role": "背景色",
+      "usage": "页面与海报底色、卡片底",
+      "usage_short": "页面与海报底色"
+    }
+  ],
+  "contrast_pairs": [
+    {
+      "id": "P1",
+      "label": "墨蓝 / 浅底",
+      "fg": "ink-blue",
+      "bg": "paper",
+      "fg_hex": "#1F2A44",
+      "bg_hex": "#F5F5F2",
+      "ratio": 13.05,
+      "level": "AAA",
+      "body_text_ok": true,
+      "usage": "正文、标题（默认组合）"
+    },
+    {
+      "id": "P2",
+      "label": "墨蓝 / 暖砂",
+      "fg": "ink-blue",
+      "bg": "warm-sand",
+      "fg_hex": "#1F2A44",
+      "bg_hex": "#E8DCC8",
+      "ratio": 10.53,
+      "level": "AAA",
+      "body_text_ok": true,
+      "usage": "暖色分区上的标题与正文"
+    },
+    {
+      "id": "P3",
+      "label": "墨蓝 / 纯白",
+      "fg": "ink-blue",
+      "bg": "white",
+      "fg_hex": "#1F2A44",
+      "bg_hex": "#FFFFFF",
+      "ratio": 14.26,
+      "level": "AAA",
+      "body_text_ok": true,
+      "usage": "卡片、邮件正文"
+    },
+    {
+      "id": "P4",
+      "label": "暖砂 / 墨蓝",
+      "fg": "warm-sand",
+      "bg": "ink-blue",
+      "fg_hex": "#E8DCC8",
+      "bg_hex": "#1F2A44",
+      "ratio": 10.53,
+      "level": "AAA",
+      "body_text_ok": true,
+      "usage": "深底海报的副标题与说明"
+    },
+    {
+      "id": "P5",
+      "label": "浅底 / 墨蓝",
+      "fg": "paper",
+      "bg": "ink-blue",
+      "fg_hex": "#F5F5F2",
+      "bg_hex": "#1F2A44",
+      "ratio": 13.05,
+      "level": "AAA",
+      "body_text_ok": true,
+      "usage": "深底海报的正文与条目"
+    },
+    {
+      "id": "P6",
+      "label": "纯白 / 墨蓝",
+      "fg": "white",
+      "bg": "ink-blue",
+      "fg_hex": "#FFFFFF",
+      "bg_hex": "#1F2A44",
+      "ratio": 14.26,
+      "level": "AAA",
+      "body_text_ok": true,
+      "usage": "深底反白标题、按钮文字"
+    },
+    {
+      "id": "P7",
+      "label": "中性灰 / 纯白",
+      "fg": "neutral-gray",
+      "bg": "white",
+      "fg_hex": "#6B7280",
+      "bg_hex": "#FFFFFF",
+      "ratio": 4.83,
+      "level": "AA",
+      "body_text_ok": true,
+      "usage": "纯白底上的注释文字"
+    },
+    {
+      "id": "P8",
+      "label": "中性灰 / 浅底",
+      "fg": "neutral-gray",
+      "bg": "paper",
+      "fg_hex": "#6B7280",
+      "bg_hex": "#F5F5F2",
+      "ratio": 4.43,
+      "level": "AA-large",
+      "body_text_ok": false,
+      "usage": "仅限大号文字或图形（正文不达标）"
+    },
+    {
+      "id": "P9",
+      "label": "珊瑚橙 / 墨蓝",
+      "fg": "coral",
+      "bg": "ink-blue",
+      "fg_hex": "#E4572E",
+      "bg_hex": "#1F2A44",
+      "ratio": 3.87,
+      "level": "AA-large",
+      "body_text_ok": false,
+      "usage": "仅限 24px 以上大字与图形"
+    },
+    {
+      "id": "P10",
+      "label": "珊瑚橙 / 浅底",
+      "fg": "coral",
+      "bg": "paper",
+      "fg_hex": "#E4572E",
+      "bg_hex": "#F5F5F2",
+      "ratio": 3.37,
+      "level": "AA-large",
+      "body_text_ok": false,
+      "usage": "仅限图形与色块，不做文字"
+    }
+  ]
+}

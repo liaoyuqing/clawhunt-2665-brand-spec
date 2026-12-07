@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+ 会员空间平台 · 占位标识（placeholder identity）
+ 三种组合均以 <symbol> 定义：logo-horizontal / logo-vertical / logo-mono。
+ 页面内所有出现处一律写 <use href="#logo-xxx"/>，不复制图形本体；
+ 正式标识确定后运行 scripts/replace-logo.py 替换 symbol 内容并重导出引用样例。
+ 文字保留为 <text>（文字不转曲）；无字体环境请用 logo-outlined.svg。
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="logo-title logo-desc">
+ <title id="logo-title">会员空间平台占位标识：横版、竖版、单色三种组合</title>
+ <desc id="logo-desc">标识图形为几何空间环加会员圆点，中文文字标为“会员空间平台”。三种组合以 symbol 定义，通过 use 引用，可一键替换。</desc>
+ <style>
+ .page-bg { fill: #F5F5F2; }
+ .panel { fill: #FFFFFF; }
+ .panel-dark { fill: #1F2A44; }
+ .caption { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 12px; letter-spacing: .04em; fill: #6B7280; }
+ .caption-strong { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 13px; font-weight: 600; fill: #1F2A44; }
+ .caption-on-dark { fill: #E8DCC8; }
+ .note { font-family: Inter, "Noto Sans SC", sans-serif; font-size: 11px; fill: #6B7280; }
+ </style>
+
+ <defs>
+ <!-- SYMBOL:logo-mark:START -->
+ <symbol id="logo-mark" viewBox="0 0 64 64">
+ <title>标识图形：空间环 + 会员点（彩色版）</title>
+ <path fill="currentColor" fill-rule="evenodd" d="M18 4h28a14 14 0 0 1 14 14v28a14 14 0 0 1-14 14H18A14 14 0 0 1 4 46V18A14 14 0 0 1 18 4Zm7 14a7 7 0 0 0-7 7v14a7 7 0 0 0 7 7h14a7 7 0 0 0 7-7V25a7 7 0 0 0-7-7H25Z"/>
+ <circle cx="32" cy="32" r="7" fill="#E4572E"/>
+ </symbol>
+ <!-- SYMBOL:logo-mark:END -->
+
+ <!-- SYMBOL:logo-mark-mono:START -->
+ <symbol id="logo-mark-mono" viewBox="0 0 64 64">
+ <title>标识图形：空间环 + 会员点（单色版）</title>
+ <path fill="currentColor" fill-rule="evenodd" d="M18 4h28a14 14 0 0 1 14 14v28a14 14 0 0 1-14 14H18A14 14 0 0 1 4 46V18A14 14 0 0 1 18 4Zm4 28a10 10 0 1 0 20 0 10 10 0 1 0-20 0Z"/>
+ </symbol>
+ <!-- SYMBOL:logo-mark-mono:END -->
+
+ <!-- SYMBOL:logo-horizontal:START -->
+ <symbol id="logo-horizontal" viewBox="0 0 396 96">
+ <title>会员空间平台 · 横版组合</title>
+ <use href="#logo-mark" x="8" y="16" width="64" height="64"/>
+ <text x="88" y="61" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-horizontal:END -->
+
+ <!-- SYMBOL:logo-vertical:START -->
+ <symbol id="logo-vertical" viewBox="0 0 288 200">
+ <title>会员空间平台 · 竖版组合</title>
+ <use href="#logo-mark" x="96" y="8" width="96" height="96"/>
+ <text x="144" y="168" text-anchor="middle" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-vertical:END -->
+
+ <!-- SYMBOL:logo-mono:START -->
+ <symbol id="logo-mono" viewBox="0 0 396 96">
+ <title>会员空间平台 · 单色组合</title>
+ <use href="#logo-mark-mono" x="8" y="16" width="64" height="64"/>
+ <text x="88" y="61" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-mono:END -->
+ </defs>
+
+ <rect class="page-bg" width="1200" height="880"/>
+ <text x="48" y="46" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="18" font-weight="600" fill="#1F2A44">会员空间平台 · 占位标识（Placeholder Identity）</text>
+ <text x="48" y="68" class="note">v1.0 · 三种组合均为 symbol 组件，页面内统一用 use 引用 · 文字保留为 text，不转曲</text>
+
+ <!-- 横版 -->
+ <rect class="panel" x="48" y="86" width="1104" height="196" rx="4"/>
+ <text x="72" y="118" class="caption-strong">01 横版 / Horizontal</text>
+ <text x="300" y="118" class="caption">viewBox 396 × 96 · 最小使用宽度 132 px / 35 mm</text>
+ <use href="#logo-horizontal" x="120" y="136" width="396" height="96" color="#1F2A44"/>
+
+ <!-- 竖版 -->
+ <rect class="panel" x="48" y="298" width="1104" height="300" rx="4"/>
+ <text x="72" y="330" class="caption-strong">02 竖版 / Vertical</text>
+ <text x="300" y="330" class="caption">viewBox 288 × 200 · 最小使用宽度 96 px / 26 mm</text>
+ <use href="#logo-vertical" x="456" y="350" width="288" height="200" color="#1F2A44"/>
+
+ <!-- 单色 -->
+ <rect class="panel-dark" x="48" y="614" width="1104" height="220" rx="4"/>
+ <text x="72" y="646" class="caption-strong caption-on-dark">03 单色 / Mono</text>
+ <text x="300" y="646" class="caption caption-on-dark">viewBox 396 × 96 · 单一 currentColor，用于单色印刷、烫印、深底反白</text>
+ <use href="#logo-mono" x="120" y="672" width="396" height="96" color="#F5F5F2"/>
+ <use href="#logo-mono" x="560" y="672" width="396" height="96" color="#E8DCC8"/>
+ <text x="120" y="812" class="note" fill="#E8DCC8">单色版不含强调色圆点，整体随 currentColor 变为单色，可直接用于 1 色印刷与压凸。</text>
+</svg>

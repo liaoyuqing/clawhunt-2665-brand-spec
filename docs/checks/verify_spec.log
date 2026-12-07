@@ -1,0 +1,27 @@
+# verify_spec 2026-12-07T21:46:14
+[PASS] AC1 母版存在 · logo/logo.svg
+[PASS] AC1 三种组合 · symbol: logo-horizontal, logo-vertical, logo-mono
+[PASS] AC1 页面以 use 引用而非复制本体 · 7 处 use
+[PASS] AC1 use 引用全部可解析 · 45 处 use 全部指向已定义 symbol
+[PASS] AC1 一键替换脚本 · scripts/replace-logo.py
+[PASS] AC1 替换前后哈希留痕 · 9 行 before -> after
+[PASS] AC2 五色齐全 · 5 个颜色
+[PASS] AC2 每色 HEX/RGB/CMYK 三值齐全且自洽 · 5 色 × 3 套数值
+[PASS] AC2 对比度声明与 WCAG 复算一致 · 10 组全部一致
+[PASS] AC2 正文可用组合 ≥ 4 · 7 组 ≥ 4.5:1：P1 13.05、P2 10.53、P3 14.26、P4 10.53、P5 13.05、P6 14.26、P7 4.83
+[PASS] AC2 CSV 与 JSON 同源同值 · 5 行 × HEX/RGB/CMYK 全部一致
+[PASS] AC3 中文黑体 + 西文无衬线各一款 · Noto Sans SC、Inter
+[PASS] AC3 授权文件为 OFL 1.1 原文 · 2 份 OEM 原文含 SIL OPEN FONT LICENSE / Version 1.1
+[PASS] AC3 四级字号 · 标题 48px / 副标题 32px / 正文 20px / 注释 14px
+[PASS] AC3 字号阶梯递减且互不重复 · 48、32、20、14
+[PASS] AC3 相邻级差在 1.3–1.8 之间 · 级差 1.5、1.6、1.43
+[PASS] AC3 CSS 变量覆盖四级 · tokens.css
+[PASS] AC4 辅助图形 ≥ 6 · 8 个 symbol
+[PASS] AC4 全部为可编辑矢量元素 · 8 个 symbol 仅用 path/circle/rect/polygon 等矢量元素
+[PASS] AC4 图形用途清单 · 8 条用途说明
+[PASS] AC4 清单标注可编辑矢量 · 全部 editable_vector = true
+[PASS] AC5 真实品牌名/人名 0 命中 · 88 个黑名单词扫描 37 个文本文件
+[PASS] AC5 仓库无位图肖像/照片 · 0 个 jpg/gif/bmp/tiff
+[PASS] AC5 SVG 未嵌入位图 · 全部为矢量
+# 断言 24 条，通过 24 条，失败 0 条
+# AC1–AC5: AC1=PASS AC2=PASS AC3=PASS AC4=PASS AC5=PASS

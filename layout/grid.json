@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "name": "会员空间平台 · 海报网格参数",
+    "version": "1.0",
+    "rule": "12 栏网格；安全边距 = 短边 × 6%；栏宽 = (内容宽 − 11 × 沟槽) / 12",
+    "source": "layout/grid.json",
+    "generator": "scripts/gen_layout_grids.py"
+  },
+  "layouts": [
+    {
+      "id": "poster-screen",
+      "name": "海报 · 屏幕",
+      "width": 1080,
+      "height": 1920,
+      "unit": "px",
+      "columns": 12,
+      "margin_ratio": 0.06,
+      "gutter": 24,
+      "artboard": "poster-grid.svg"
+    },
+    {
+      "id": "poster-a2",
+      "name": "海报 · A2 印刷",
+      "width": 594,
+      "height": 420,
+      "unit": "mm",
+      "columns": 12,
+      "margin_ratio": 0.06,
+      "gutter": 6,
+      "artboard": "poster-grid-print.svg"
+    }
+  ]
+}

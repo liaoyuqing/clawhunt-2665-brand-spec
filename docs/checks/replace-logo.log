@@ -1,0 +1,12 @@
+# demo run in .cache/replace-demo（副本演示，交付物未被修改）
+# 2026-12-07T20:56:42 | demo | #logo-mark <- demo-mark.svg (viewBox 0 0 64 64); 文字标 -> 示例会员空间平台（横版/竖版/单色 3 处）; viewBox 重算: 横版 +50 px、竖版 +94 px、单色 +50 px
+  logo/logo.svg                            9e04f98aa2151265 -> 7c5662390703a7fc  [changed]
+  logo/logo-horizontal.svg                 fc6f270e5e5ef229 -> 93d4134d85c89629  [changed]
+  logo/logo-vertical.svg                   a0c814e946c179e8 -> 2152701fa66a2da0  [changed]
+  logo/logo-mono.svg                       055c23681f0bf597 -> 806d38b1c556f9ee  [changed]
+  logo/logo-outlined.svg                   700700085858a7e6 -> ec50192108ce2a1d  [changed]
+  logo/exports/logo-horizontal@3x.png      aea150484cf8cb06 -> 342f6ae4c908bc82  [changed]
+  samples/poster-a2.svg                    d7631194d4316d6a -> a2f2c05503f15d82  [changed]
+  samples/social-card-1080.svg             3d61dafad849109c -> 761ce92fcb96d0e7  [changed]
+  samples/welcome-card-a5.svg              856371ca298513f6 -> cf1792c746416515  [changed]
+  rebuilt: build_logo_files.py, build_samples.py, build_outlined_logo.py, render_png.py

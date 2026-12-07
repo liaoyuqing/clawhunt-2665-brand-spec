@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 模板由 scripts/build_samples.py 注入 logo/logo.svg 的 defs 生成 samples/welcome-card-a5.svg。 -->
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="148mm" viewBox="0 0 210 148" role="img" aria-label="A5 欢迎卡">
+ <title>会员空间平台 · A5 新会员欢迎卡</title>
+ <defs><defs>
+ <!-- SYMBOL:logo-mark:START -->
+ <symbol id="logo-mark" viewBox="0 0 64 64">
+ <title>标识图形：空间环 + 会员点（彩色版）</title>
+ <path fill="currentColor" fill-rule="evenodd" d="M18 4h28a14 14 0 0 1 14 14v28a14 14 0 0 1-14 14H18A14 14 0 0 1 4 46V18A14 14 0 0 1 18 4Zm7 14a7 7 0 0 0-7 7v14a7 7 0 0 0 7 7h14a7 7 0 0 0 7-7V25a7 7 0 0 0-7-7H25Z"/>
+ <circle cx="32" cy="32" r="7" fill="#E4572E"/>
+ </symbol>
+ <!-- SYMBOL:logo-mark:END -->
+
+ <!-- SYMBOL:logo-mark-mono:START -->
+ <symbol id="logo-mark-mono" viewBox="0 0 64 64">
+ <title>标识图形：空间环 + 会员点（单色版）</title>
+ <path fill="currentColor" fill-rule="evenodd" d="M18 4h28a14 14 0 0 1 14 14v28a14 14 0 0 1-14 14H18A14 14 0 0 1 4 46V18A14 14 0 0 1 18 4Zm4 28a10 10 0 1 0 20 0 10 10 0 1 0-20 0Z"/>
+ </symbol>
+ <!-- SYMBOL:logo-mark-mono:END -->
+
+ <!-- SYMBOL:logo-horizontal:START -->
+ <symbol id="logo-horizontal" viewBox="0 0 396 96">
+ <title>会员空间平台 · 横版组合</title>
+ <use href="#logo-mark" x="8" y="16" width="64" height="64"/>
+ <text x="88" y="61" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-horizontal:END -->
+
+ <!-- SYMBOL:logo-vertical:START -->
+ <symbol id="logo-vertical" viewBox="0 0 288 200">
+ <title>会员空间平台 · 竖版组合</title>
+ <use href="#logo-mark" x="96" y="8" width="96" height="96"/>
+ <text x="144" y="168" text-anchor="middle" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-vertical:END -->
+
+ <!-- SYMBOL:logo-mono:START -->
+ <symbol id="logo-mono" viewBox="0 0 396 96">
+ <title>会员空间平台 · 单色组合</title>
+ <use href="#logo-mark-mono" x="8" y="16" width="64" height="64"/>
+ <text x="88" y="61" font-family="'Noto Sans SC', 'Source Han Sans SC', sans-serif" font-size="40" font-weight="700" letter-spacing="2" fill="currentColor">会员空间平台</text>
+ </symbol>
+ <!-- SYMBOL:logo-mono:END -->
+ </defs></defs>
+ <rect width="210" height="148" fill="#F5F5F2"/>
+ <use href="#logo-horizontal" x="14" y="14" width="99" height="24" color="#1F2A44"/>
+ <text x="14" y="66" font-family="'Noto Sans SC', sans-serif" font-size="12" font-weight="700" fill="#1F2A44">欢迎加入</text>
+ <text x="14" y="80" font-family="'Noto Sans SC', sans-serif" font-size="8" font-weight="600" fill="#1F2A44">会员空间平台</text>
+ <text x="14" y="98" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="5" fill="#1F2A44">你的会员编号与权益已生效，扫码领取欢迎包。</text>
+ <text x="14" y="108" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="5" fill="#1F2A44">内含场地动线、服务清单与活动日历。</text>
+ <text x="14" y="134" font-family="Inter, 'Noto Sans SC', sans-serif" font-size="3.7" fill="#6B7280">v1.0 · 2026-12 · 占位物料，正式标识确定后整体替换</text>
+ <rect x="150" y="14" width="46" height="120" rx="4" fill="#1F2A44"/>
+ <use href="#logo-vertical" x="153" y="42" width="40" height="27.8" color="#F5F5F2"/>
+ <circle cx="173" cy="104" r="6" fill="#E4572E"/>
+ <text x="173" y="122" text-anchor="middle" font-family="Inter, sans-serif" font-size="3.7" fill="#E8DCC8">MEMBER KIT</text>
+</svg>
